@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polyrag"
+version = "0.1.0"
+description = "Urdu, Hindi and English retrieval in one system: script-aware tokenizer, BM25 and a character n-gram hybrid."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Usman Ali" }]
+keywords = ["retrieval", "bm25", "urdu", "hindi", "multilingual", "tokenizer"]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
